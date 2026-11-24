@@ -1,2 +1,2 @@
 # syllabust-site
-syllabust.io waitlist site
+syllabust.io waitlist, served by GitHub Pages.
